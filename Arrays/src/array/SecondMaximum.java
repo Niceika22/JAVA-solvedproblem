@@ -9,7 +9,7 @@ public class SecondMaximum {
 		int arr[]= {10,50,20,80,30};
 		int max=Integer.MIN_VALUE;
 		int max2=Integer.MIN_VALUE;
-		for(int i=1;i<arr.length;i++) {
+		for(int i=0;i<arr.length;i++) {
 			
 			if(max<arr[i]) {
 				max2=max;
