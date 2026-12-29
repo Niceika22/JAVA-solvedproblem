@@ -17,13 +17,13 @@ class car{
 public class classAndObjectexample {
 
 	public static void main(String[] args) {
-		car c1=new car();
-		//car c2=new car();
-		c1.display();
-		c1.accelerate();
-		c1.display();
-		c1.brak();
-		c1.display();
+		car c2=new car();
+
+		c2.display();
+		c2.accelerate();
+		c2.display();
+		c2.brak();
+		c2.display();
 
 	}
 
