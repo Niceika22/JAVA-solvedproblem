@@ -11,7 +11,7 @@ public class anagram {
 		char b[]=s2.toCharArray();
 		Arrays.sort(a);//eilnst
 		Arrays.sort(b);//eilnst
-		Arrays.equals(a, b);
+		//Arrays.equals(a, b);
 		if(Arrays.equals(a,b)) {
 			System.out.println("Anagram");
 		}else {
